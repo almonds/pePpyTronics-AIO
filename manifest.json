@@ -1,0 +1,13 @@
+{
+  "name": "pePpyTronics (push-button power)",
+  "version": "244",
+  "new_install_prompt_erase": false,
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        { "path": "peppytronics_merged.bin", "offset": 0 }
+      ]
+    }
+  ]
+}
