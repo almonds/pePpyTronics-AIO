@@ -1,6 +1,6 @@
 {
   "name": "pePpyTronics (push-button power)",
-  "version": "244",
+  "version": "245",
   "new_install_prompt_erase": false,
   "builds": [
     {
